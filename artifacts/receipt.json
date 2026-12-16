@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "status": "completed",
+  "mode": "offline-step",
+  "creo_written": false,
+  "analytic_volume": 113716.814693,
+  "actual_volume": 113716.814693,
+  "volume_delta_pct": 0.0,
+  "bounds": [
+    -50.0,
+    -30.0,
+    -0.0,
+    50.0,
+    30.0,
+    20.0
+  ],
+  "step_path": "C:/Users/Administrator/WorkBuddy/2026-12-16-08-54-33/creo10-skill/out/candidate.stp",
+  "verification": [
+    {
+      "name": "kernel_available",
+      "status": "PASS",
+      "detail": "OCP loaded"
+    },
+    {
+      "name": "shape_valid",
+      "status": "PASS",
+      "detail": "BRepCheck_Analyzer"
+    },
+    {
+      "name": "closed_solid",
+      "status": "PASS",
+      "detail": "True"
+    },
+    {
+      "name": "step_roundtrip",
+      "status": "PASS",
+      "detail": "candidate.stp"
+    },
+    {
+      "name": "volume_match",
+      "status": "PASS",
+      "detail": "delta 0.0000%"
+    }
+  ],
+  "gate": {
+    "pass": true,
+    "failed": []
+  },
+  "recovery": {
+    "decision": "none"
+  }
+}
