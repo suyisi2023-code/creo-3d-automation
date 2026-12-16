@@ -1,0 +1,6 @@
+{
+  "base": {"shape": "box", "length": 100, "width": 60, "height": 20, "center": [0, 0, 10]},
+  "features": [
+    {"kind": "cut", "shape": "cylinder", "radius": 10, "height": 20, "center": [0, 0, 10]}
+  ]
+}
